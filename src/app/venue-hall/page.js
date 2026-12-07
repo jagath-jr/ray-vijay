@@ -105,7 +105,7 @@ const venuesData = [
   {
     id: "ray-royal-suites",
     title: "Ray Royal Suites",
-    subtitle: "24 Luxury Rooms",
+    subtitle: "14 Luxury Rooms",
     description: "Designed to provide the ultimate comfort for you and your VIP guests, Ray Royal Suites offer luxurious accommodation. Every room is a haven of relaxation ensuring a premium stay experience.",
     boxTitle: "Features:",
     boxSubtitle: "",

@@ -33,7 +33,7 @@ export default function Home() {
   const spacesData = [
     {
       title: "RAY SIGNATURE",
-      description: "Luxury banquet space designed for grand weddings, receptions, and premium celebrations. Featuring elegant interiors and a sophisticated ambiance for unforgettable events.",
+      description: "Luxury banquet space designed for grand weddings, receptions, corporate events, and premium celebrations. Featuring elegant interiors and a sophisticated ambiance for unforgettable events.",
       image: "/spaces-features-section-img-1.webp",
     },
     {
