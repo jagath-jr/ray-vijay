@@ -34,7 +34,7 @@ export default function Home() {
     {
       title: "RAY SIGNATURE",
       description: "Luxury banquet space designed for grand weddings, receptions, corporate events, and premium celebrations. Featuring elegant interiors and a sophisticated ambiance for unforgettable events.",
-      image: "/spaces-features-section-img-1.webp",
+      image: "/RAY SIGNATURE.webp",
     },
     {
       title: "RAY BANQUET",
@@ -44,7 +44,7 @@ export default function Home() {
     {
       title: "RAY HERITAGE",
       description: "Modern conference and private event space designed for business meetings and exclusive gatherings. Offering a refined atmosphere with comfort, privacy, and professional elegance.",
-      image: "/spaces-features-section-img-3.webp",
+      image: "/RAY HERITAGE.webp",
     },
   ];
 

@@ -10,7 +10,7 @@ if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
 }
 
-// 1. DATA ARRAY: Add or edit all your venues here easily
+// 1. DATA ARRAY: Set blur: true on representative/placeholder images, blur: false on real venue photos
 const venuesData = [
   {
     id: "ray-signature",
@@ -22,9 +22,9 @@ const venuesData = [
     list: ["Luxury Weddings", "Receptions", "Corporate Events", "Concerts & Gala Nights"],
     hasAC: true,
     images: [
-      "/ray-signature-img.webp",
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1200&q=80"
+      { src: "/RAY SIGNATURE.webp", blur: false },
+      { src: "/RAY_SIGNATURE_2.webp", blur: false },
+      { src: "/RAY_SIGNATURE_3.webp", blur: false }
     ]
   },
   {
@@ -37,9 +37,9 @@ const venuesData = [
     list: ["Wedding Receptions", "Corporate Conferences", "Social Gatherings", "Premium Banquets"],
     hasAC: true,
     images: [
-      "/ray-banquet-img1.webp", 
-      "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=80", 
-      "/ray-banquet-img2.webp"  
+      { src: "/ray-banquet-img1.webp", blur: true },
+      { src: "https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1200&q=80", blur: true },
+      { src: "/ray-banquet-img2.webp", blur: true }
     ]
   },
   {
@@ -52,9 +52,9 @@ const venuesData = [
     list: ["Engagement Ceremonies", "Birthday Celebrations", "Cultural Events", "Private Gatherings"],
     hasAC: true,
     images: [
-      "/ray-heritage-img1.webp", 
-      "/ray-heritage-img2.webp",  
-      "/ray-heritage-img3.webp"   
+      { src: "/ray-heritage-img1.webp", blur: true },
+      { src: "/ray-heritage-img2.webp", blur: true },
+      { src: "/ray-heritage-img3.webp", blur: true }
     ]
   },
   {
@@ -67,9 +67,9 @@ const venuesData = [
     list: ["Business Meetings", "Seminars & Workshops", "Corporate Training", "Executive Conferences"],
     hasAC: true,
     images: [
-      "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&q=80",
-      "https://images.unsplash.com/photo-1531973486364-5fa64260d75b?auto=format&fit=crop&w=1200&q=80"
+      { src: "https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80", blur: true },
+      { src: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=1200&q=80", blur: true },
+      { src: "https://images.unsplash.com/photo-1531973486364-5fa64260d75b?auto=format&fit=crop&w=1200&q=80", blur: true }
     ]
   },
   {
@@ -82,9 +82,9 @@ const venuesData = [
     list: ["Rooftop Parties", "Cocktail Nights", "Sangeet Events", "Social Celebrations"],
     hasAC: false,
     images: [
-      "ray-skywalk-img2.webp", 
-      "ray-skywalk-img3.webp", 
-      "ray-skywalk-img1.webp"  
+      { src: "ray-skywalk-img2.webp", blur: true },
+      { src: "ray-skywalk-img3.webp", blur: true },
+      { src: "ray-skywalk-img1.webp", blur: true }
     ]
   },
   {
@@ -95,11 +95,11 @@ const venuesData = [
     boxTitle: "600+ Guests",
     boxSubtitle: "Highlights:",
     list: ["Premium Guest Arrival Experience", "Spacious Gathering Area", "Perfect for Welcome Setups & Exhibitions", "Luxury Ambience"],
-    hasAC: false, // Turned off AC indicator here
+    hasAC: false,
     images: [
-      "ray-gateway-img1.webp",
-      "ray-gateway-img3.webp",
-      "ray-gateway-img2.webp"
+      { src: "ray-gateway-img1.webp", blur: true },
+      { src: "ray-gateway-img3.webp", blur: true },
+      { src: "ray-gateway-img2.webp", blur: true }
     ]
   },
   {
@@ -112,9 +112,9 @@ const venuesData = [
     list: ["Elegant Interiors", "Premium Comfort", "VIP Hospitality", "Luxury Stay Experience"],
     hasAC: true,
     images: [
-      "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1200&q=80",
-      "ray-royalsutes-img1.webp",
-      "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80"
+      { src: "ray-royal-suites-image.webp", blur: false },
+      // { src: "ray-royalsutes-img1.webp", blur: true },
+      // { src: "https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=1200&q=80", blur: true }
     ]
   },
   {
@@ -125,11 +125,11 @@ const venuesData = [
     boxTitle: "900+ Guests",
     boxSubtitle: "Ideal For:",
     list: ["Open-Air Functions", "Cultural Events", "Wedding Ceremonies", "Community Gatherings"],
-    hasAC: false, // Turned off AC indicator here
+    hasAC: false,
     images: [
-      "ray-atrium-img1.webp", 
-      "ray-atrium-img2.webp", 
-      "ray-atrium-img3.webp"  
+      { src: "ray-atrium-img1.webp", blur: true },
+      { src: "ray-atrium-img2.webp", blur: true },
+      { src: "ray-atrium-img3.webp", blur: true }
     ]
   }
 ];
@@ -141,7 +141,6 @@ const WindIcon = () => (
   </svg>
 );
 
-
 // 2. REUSABLE VENUE COMPONENT
 const VenueSection = ({ data, isFirst }) => {
   const sectionRef = useRef(null);
@@ -151,7 +150,7 @@ const VenueSection = ({ data, isFirst }) => {
   useEffect(() => {
     const slideInterval = setInterval(() => {
       setCurrentSlide((prev) => (prev === data.images.length - 1 ? 0 : prev + 1));
-    }, 4000); 
+    }, 4000);
     return () => clearInterval(slideInterval);
   }, [data.images.length]);
 
@@ -180,7 +179,7 @@ const VenueSection = ({ data, isFirst }) => {
 
   return (
     <div id={data.id} ref={sectionRef} className={`w-full ${isFirst ? 'pt-32 md:pt-40' : 'pt-20 md:pt-28'}`}>
-      
+
       {/* HEADER / INTRO */}
       <section className="pb-12 md:pb-16 px-6 md:px-12 max-w-5xl mx-auto text-center">
         <h2 className="intro-anim text-[#6C031D] text-5xl md:text-6xl lg:text-[72px] font-serif uppercase tracking-widest mb-4">
@@ -197,42 +196,42 @@ const VenueSection = ({ data, isFirst }) => {
       {/* SPLIT SECTION (IMAGE & INFO BOX) */}
       <section className="split-section px-6 md:px-12 pb-10 md:pb-16 max-w-6xl mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 md:gap-8">
-          
+
           {/* Left Column: Image Slider */}
           <div className="split-anim relative w-full aspect-square lg:aspect-auto bg-gray-200 group overflow-hidden">
-            {data.images.map((src, index) => (
-              <img 
+            {data.images.map((image, index) => (
+              <div
                 key={index}
-                src={src} 
-                alt={`${data.title} Image ${index + 1}`} 
-                className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out ${
-                  index === currentSlide ? "opacity-100 z-10" : "opacity-0 z-0"
+                className={`absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out ${
+                  index === currentSlide ? "opacity-100 z-10" : "opacity-0 z-0 pointer-events-none"
                 }`}
-              />
-            ))}
-            <div className="absolute inset-0 bg-black/10 transition-opacity group-hover:bg-black/0 z-20 pointer-events-none"></div>
-            
-            {/* 👇 TEMPORARY BLUR LAYER 👇 */}
-            <div className="absolute inset-0 backdrop-blur-[5px] bg-white/20 z-20 pointer-events-none"></div>
-            {/* 👆 ======================= 👆 */}
+              >
+                <img
+                  src={image.src}
+                  alt={`${data.title} Image ${index + 1}`}
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-black/10 transition-opacity group-hover:bg-black/0 pointer-events-none"></div>
 
-            {/* 👇 LOADING SPINNER & CAPTION OVERLAY 👇 */}
-            <div className="absolute inset-0 flex flex-col items-center justify-center z-30 pointer-events-none p-6 text-center">
-              {/* <svg className="animate-spin h-10 w-10 text-white mb-4 drop-shadow-md" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
-                <circle className="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="4"></circle>
-                <path className="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
-              </svg> */}
-              <p className="text-white text-sm md:text-base font-medium tracking-wide bg-black/40 px-4 py-2 rounded-lg backdrop-blur-sm shadow-lg">
-                (Representative Images – Actual venue images coming soon...)
-              </p>
-            </div>
-            {/* 👆 ===================================== 👆 */}
+                {/* Controlled by image.blur inside venuesData */}
+                {image.blur && (
+                  <>
+                    <div className="absolute inset-0 backdrop-blur-[5px] bg-white/20 pointer-events-none"></div>
+                    <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none p-6 text-center">
+                      <p className="text-white text-sm md:text-base font-medium tracking-wide bg-black/40 px-4 py-2 rounded-lg backdrop-blur-sm shadow-lg">
+                        (Representative Images – Actual venue images coming soon...)
+                      </p>
+                    </div>
+                  </>
+                )}
+              </div>
+            ))}
 
             {/* Dots Pagination */}
             <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-2 z-40">
               {data.images.map((_, i) => (
-                <button 
-                  key={i} 
+                <button
+                  key={i}
                   onClick={() => setCurrentSlide(i)}
                   aria-label={`Go to slide ${i + 1}`}
                   className={`w-2.5 h-2.5 rounded-full border border-white transition-colors duration-300 ${
@@ -251,13 +250,13 @@ const VenueSection = ({ data, isFirst }) => {
                 <h3 className="text-3xl md:text-4xl lg:text-5xl font-serif mb-8 tracking-wide">
                   {data.boxTitle}
                 </h3>
-                
+
                 {data.boxSubtitle && (
                   <h4 className="text-xl md:text-2xl font-serif mb-4">
                     {data.boxSubtitle}
                   </h4>
                 )}
-                
+
                 <ul className="space-y-3 pl-2 md:pl-4 mb-12 text-lg md:text-xl font-serif tracking-wide">
                   {data.list.map((item, i) => (
                     <li key={i} className="flex items-center gap-3">
@@ -267,7 +266,7 @@ const VenueSection = ({ data, isFirst }) => {
                   ))}
                 </ul>
               </div>
-              
+
               {/* Conditional Rendering for Air-Conditioning */}
               {data.hasAC && (
                 <div className="flex items-center gap-4 mt-8">
@@ -285,7 +284,6 @@ const VenueSection = ({ data, isFirst }) => {
     </div>
   );
 };
-
 
 // 3. MAIN PAGE COMPONENT
 export default function VenuesPage() {
@@ -306,7 +304,7 @@ export default function VenuesPage() {
 
   return (
     <main className="bg-white min-h-screen overflow-hidden">
-      
+
       {/* Loop through all venues dynamically */}
       {venuesData.map((venue, index) => (
         <VenueSection key={venue.id} data={venue} isFirst={index === 0} />
@@ -321,13 +319,13 @@ export default function VenuesPage() {
           <h2 className="font-['Inter'] text-3xl md:text-5xl lg:text-6xl font-semibold mb-8 leading-tight">
             Schedule a visit or book your event today.
           </h2>
-          
+
           <p className="text-white/80 text-base md:text-lg font-light leading-relaxed mb-10 max-w-xl">
             Reach out to us to see how we can do it for you. Let’s join hands for a great future..
           </p>
 
-          <Link 
-            href="/contact" 
+          <Link
+            href="/contact"
             className="font-['Inter'] bg-white text-[#800000] inline-flex items-center gap-3 text-sm md:text-base font-bold px-8 py-4 rounded-xl hover:bg-gray-100 transition-colors duration-300"
           >
             Contact Us
