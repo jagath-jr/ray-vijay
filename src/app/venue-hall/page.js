@@ -52,9 +52,9 @@ const venuesData = [
     list: ["Engagement Ceremonies", "Birthday Celebrations", "Cultural Events", "Private Gatherings"],
     hasAC: true,
     images: [
-      { src: "/ray-heritage-img1.webp", blur: true },
-      { src: "/ray-heritage-img2.webp", blur: true },
-      { src: "/ray-heritage-img3.webp", blur: true }
+      { src: "/RAY HERITAGE.webp", blur: false },
+      // { src: "/ray-heritage-img2.webp", blur: true },
+      // { src: "/ray-heritage-img3.webp", blur: true }
     ]
   },
   {
@@ -97,9 +97,9 @@ const venuesData = [
     list: ["Premium Guest Arrival Experience", "Spacious Gathering Area", "Perfect for Welcome Setups & Exhibitions", "Luxury Ambience"],
     hasAC: false,
     images: [
-      { src: "ray-gateway-img1.webp", blur: true },
-      { src: "ray-gateway-img3.webp", blur: true },
-      { src: "ray-gateway-img2.webp", blur: true }
+      { src: "/Ray-Gateway-01.webp", blur: false },
+      { src: "/Ray-Gateway-02.webp", blur: false },
+      { src: "/Ray-Gateway-03.webp", blur: false }
     ]
   },
   {
@@ -127,9 +127,9 @@ const venuesData = [
     list: ["Open-Air Functions", "Cultural Events", "Wedding Ceremonies", "Community Gatherings"],
     hasAC: false,
     images: [
-      { src: "ray-atrium-img1.webp", blur: true },
-      { src: "ray-atrium-img2.webp", blur: true },
-      { src: "ray-atrium-img3.webp", blur: true }
+      { src: "/fround-image.webp", blur: false },
+      // { src: "ray-atrium-img2.webp", blur: true },
+      // { src: "ray-atrium-img3.webp", blur: true }
     ]
   }
 ];
